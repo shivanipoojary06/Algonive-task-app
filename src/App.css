@@ -1,38 +1,211 @@
-.App {
+/* ---------- Body & Containers ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
   text-align: center;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  position: relative;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* ---------- Home Page ---------- */
+.home-img {
+  width: 350px;
+  border-radius: 12px;
+  margin: 20px 0;
+  transition: transform 0.3s;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.home-img:hover {
+  transform: scale(1.05);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.home-container button {
+  background-color: #16a34a;
   color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  margin: 20px auto 0;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  display: block;
 }
 
-.App-link {
-  color: #61dafb;
+.home-container button:hover {
+  background-color: #15803d;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ---------- Auth Pages ---------- */
+.auth-container h2 {
+  margin-bottom: 25px;
+  color: #16a34a;
 }
+
+.auth-container input {
+  width: 90%;
+  max-width: 300px;
+  padding: 12px;
+  margin: 10px auto;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  display: block;
+  font-size: 16px;
+}
+
+.auth-container button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;  /* same size as Get Started button */
+  margin: 15px auto;   /* center horizontally below inputs */
+  cursor: pointer;
+  font-size: 16px;
+  display: block;      /* allows margin: auto to center button */
+  transition: 0.3s;
+}
+
+.auth-container button:hover {
+  background-color: #15803d;
+}
+
+.switch-page {
+  text-align:center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.switch-page button {
+  background: none;
+  border: none;
+  color: #16a34a;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 0;
+  font-size: 14px;
+}
+
+/* ---------- Dashboard ---------- */
+.dashboard-container h2 {
+  color: #16a34a;
+  margin-bottom: 20px;
+}
+
+.logout-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.logout {
+  background-color: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background-color: #dc2626;
+}
+
+.pending-warning {
+  color: #b91c1c;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.task-form input {
+  width: 90%;
+  max-width: 300px;
+  padding: 10px;
+  margin: 5px auto;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  display: block;
+}
+
+.task-form button {
+  width: 90%;
+  max-width: 300px;
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 8px;
+  font-weight: bold;
+  background-color: #16a34a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background-color: #15803d;
+}
+
+.filters {
+  margin: 15px 0;
+}
+
+.filters button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 0 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filters button:hover {
+  background-color: #15803d;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #e5e7eb;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li div button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+li div button:hover {
+  opacity: 0.9;
+}
+
+li div button:nth-child(1) { background-color: #16a34a; color: white; } /* Complete */
+li div button:nth-child(2) { background-color: #f59e0b; color: white; } /* Edit */
+li div button:nth-child(3) { background-color: #ef4444; color: white; } /* Delete */
