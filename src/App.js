@@ -88,7 +88,8 @@ function App() {
   if (page === "home") {
     return (
       <div className="container home-container">
-        <h1>Welcome to Task Manager ✅</h1>
+        <h1 class="main-heading">Planify</h1>
+<p class="sub-heading">Your Journey Begins Here...</p>
         <img src={HomeImage} alt="Task Manager" className="home-img" />
         <button onClick={() => setPage("signup")}>Get Started</button>
       </div>
@@ -155,7 +156,7 @@ function App() {
           <button className="logout" onClick={logout}>Logout</button>
         </div>
 
-        <h2>Dashboard</h2>
+        <h2>My Tasks</h2>
 
         {tasks.some(task => !task.completed) && (
           <p className="pending-warning">
