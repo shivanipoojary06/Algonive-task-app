@@ -1,16 +1,14 @@
 import React, { useState, useEffect } from "react";
 import "./App.css";
-import HomeImage from "./HomeImage.jpg"; // Put your image in src/
+import HomeImage from "./HomeImage.jpg";
 
 function App() {
   const [page, setPage] = useState("home");
 
-  // Auth state
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  // Dashboard state
   const [tasks, setTasks] = useState([]);
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
@@ -28,7 +26,6 @@ function App() {
     localStorage.setItem("tasks", JSON.stringify(updated));
   };
 
-  // ---------- Auth Handlers ----------
   const handleSignup = () => {
     if (!name || !email || !password) return alert("All fields required");
     localStorage.setItem("user", JSON.stringify({ name, email, password }));
@@ -49,7 +46,6 @@ function App() {
     setPage("login");
   };
 
-  // ---------- Task Handlers ----------
   const addTask = () => {
     if (!title || !description || !dueDate) return alert("All fields required");
     const updated = [...tasks, { title, description, dueDate, completed: false }];
@@ -89,7 +85,6 @@ function App() {
     return true;
   });
 
-  // ---------- Render Pages ----------
   if (page === "home") {
     return (
       <div className="container home-container">

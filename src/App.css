@@ -1,4 +1,4 @@
-/* ---------- Body & Containers ---------- */
+
 body {
   font-family: Arial, sans-serif;
   background-color: #f9fafb;
@@ -17,7 +17,6 @@ body {
   position: relative;
 }
 
-/* ---------- Home Page ---------- */
 .home-img {
   width: 350px;
   border-radius: 12px;
@@ -46,7 +45,6 @@ body {
   background-color: #15803d;
 }
 
-/* ---------- Auth Pages ---------- */
 .auth-container h2 {
   margin-bottom: 25px;
   color: #16a34a;
@@ -68,11 +66,11 @@ body {
   color: white;
   border: none;
   border-radius: 8px;
-  padding: 12px 25px;  /* same size as Get Started button */
-  margin: 15px auto;   /* center horizontally below inputs */
+  padding: 12px 25px;
+  margin: 15px auto;
   cursor: pointer;
   font-size: 16px;
-  display: block;      /* allows margin: auto to center button */
+  display: block;     
   transition: 0.3s;
 }
 
@@ -96,7 +94,6 @@ body {
   font-size: 14px;
 }
 
-/* ---------- Dashboard ---------- */
 .dashboard-container h2 {
   color: #16a34a;
   margin-bottom: 20px;
@@ -206,6 +203,6 @@ li div button:hover {
   opacity: 0.9;
 }
 
-li div button:nth-child(1) { background-color: #16a34a; color: white; } /* Complete */
-li div button:nth-child(2) { background-color: #f59e0b; color: white; } /* Edit */
-li div button:nth-child(3) { background-color: #ef4444; color: white; } /* Delete */
+li div button:nth-child(1) { background-color: #16a34a; color: white; } 
+li div button:nth-child(2) { background-color: #f59e0b; color: white; } 
+li div button:nth-child(3) { background-color: #ef4444; color: white; } 
